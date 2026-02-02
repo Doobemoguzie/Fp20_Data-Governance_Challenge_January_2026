@@ -158,7 +158,7 @@ All percentage-based measures are **context-aware**, respecting filters and dril
 
 ![Domain Details](/Domain%20Details.PNG)
 
-Screenshots should demonstrate **analytical flow and drill-through behavior**, not every visual state.
+Screenshots should demonstrate **analytical flow and drill-through behavior.**
 
 ---
 
